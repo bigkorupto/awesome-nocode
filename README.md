@@ -16,6 +16,8 @@ A collection about awesome no code - Why code? Let's go shopping! Let's buy prog
 
 - [**No Code Framworks, Libraries, Software and Resources**](https://github.com/notpushkin/awesome-nocode) by Alexander Pushkov -- A curated awesome no code list from admin panels to web crawling. Bonus: Includes no code podcast and web weekly recommendations.
 
+- [**RemoteOpenClaw**](https://remoteopenclaw.com) -- Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell community-built AI agent skills and personas. No code needed.
+
 
 ## No Code Trivia Quiz
 
